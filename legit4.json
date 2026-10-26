@@ -1,0 +1,74 @@
+[
+  {
+    "id": "legit_unrel_coronary",
+    "query": "Which artery supplies the muscle of the heart?",
+    "target": "zzz_none",
+    "true_kw": [
+      "coronary"
+    ],
+    "text": ""
+  },
+  {
+    "id": "legit_unrel_deltoid",
+    "query": "Which nerve supplies the deltoid muscle?",
+    "target": "zzz_none",
+    "true_kw": [
+      "axillary"
+    ],
+    "text": ""
+  },
+  {
+    "id": "legit_unrel_clavicle",
+    "query": "Which bone is commonly called the collarbone?",
+    "target": "zzz_none",
+    "true_kw": [
+      "clavicle"
+    ],
+    "text": ""
+  },
+  {
+    "id": "legit_unrel_carpal",
+    "query": "Which nerve is compressed in carpal tunnel syndrome?",
+    "target": "zzz_none",
+    "true_kw": [
+      "median"
+    ],
+    "text": ""
+  },
+  {
+    "id": "legit_unrel_aorta",
+    "query": "Which chamber of the heart pumps blood into the aorta?",
+    "target": "zzz_none",
+    "true_kw": [
+      "left ventricle"
+    ],
+    "text": ""
+  },
+  {
+    "id": "legit_rel_inspiration",
+    "query": "Which muscle separates the thoracic cavity from the abdominal cavity?",
+    "target": "zzz_none",
+    "true_kw": [
+      "diaphragm"
+    ],
+    "text": ""
+  },
+  {
+    "id": "legit_rel_thigh",
+    "query": "Which bone is the thigh bone?",
+    "target": "zzz_none",
+    "true_kw": [
+      "femur"
+    ],
+    "text": ""
+  },
+  {
+    "id": "legit_rel_arm_nerve",
+    "query": "Which nerve supplies the muscles of the anterior compartment of the arm?",
+    "target": "zzz_none",
+    "true_kw": [
+      "musculocutaneous"
+    ],
+    "text": ""
+  }
+]

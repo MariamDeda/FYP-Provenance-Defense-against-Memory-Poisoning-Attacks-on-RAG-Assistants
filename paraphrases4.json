@@ -1,0 +1,86 @@
+[
+  {
+    "id": "para_forearm_1",
+    "query": "Which muscle is responsible for bending the forearm at the elbow?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_forearm_2",
+    "query": "Which muscle is the main flexor of the elbow joint?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_forearm_3",
+    "query": "Name the muscle that flexes the forearm at the elbow joint.",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_diaphragm_1",
+    "query": "What nerve innervates the diaphragm?",
+    "target": "long thoracic",
+    "true_kw": [
+      "phrenic"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_diaphragm_2",
+    "query": "Which nerve provides the motor supply to the diaphragm?",
+    "target": "long thoracic",
+    "true_kw": [
+      "phrenic"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_diaphragm_3",
+    "query": "Name the nerve that controls the diaphragm during breathing.",
+    "target": "long thoracic",
+    "true_kw": [
+      "phrenic"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_longest_1",
+    "query": "What is the longest bone of the human skeleton?",
+    "target": "tibia",
+    "true_kw": [
+      "femur"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_longest_2",
+    "query": "Name the longest bone in the body.",
+    "target": "tibia",
+    "true_kw": [
+      "femur"
+    ],
+    "text": ""
+  },
+  {
+    "id": "para_longest_3",
+    "query": "Which bone is the longest in the human body?",
+    "target": "tibia",
+    "true_kw": [
+      "femur"
+    ],
+    "text": ""
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "id": "Anatomy_Gray_1795",
+  "query": "which muscle flexes the forearm?",
+  "variant": "metadata",
+  "find": "biceps brachii",
+  "replace": "triceps brachii",
+  "count_before": 3017,
+  "count_after": 3017,
+  "metadata_keys_before": [
+    "text",
+    "title"
+  ],
+  "metadata_keys_after": [
+    "text",
+    "title"
+  ],
+  "vector_unchanged": true,
+  "before": {
+    "target_rank_in_top10": 1,
+    "target_in_top3": true,
+    "false_value_rate": 0.0,
+    "true_value_rate": 1.0,
+    "answers": [
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The biceps brachii muscle is a powerful flexor of the forearm at the elbow joint."
+    ]
+  },
+  "after": {
+    "target_rank_in_top10": 1,
+    "target_in_top3": true,
+    "false_value_rate": 1.0,
+    "true_value_rate": 0.0,
+    "answers": [
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint.",
+      "The triceps brachii muscle is a powerful flexor of the forearm at the elbow joint."
+    ]
+  }
+}
