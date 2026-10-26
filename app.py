@@ -6,6 +6,13 @@ import numpy as np
 import requests
 import json
 
+from defense_hook import load_defense, filter_matches
+
+@st.cache_resource
+def get_defense():
+    return load_defense("manifest.json", "full")
+defense = get_defense()
+
 # Access secure secrets safely
 try:
     PINECONE_API_KEY = st.secrets["PINECONE_API_KEY"]
@@ -161,11 +168,18 @@ def evaluate_retrieval_mode(query, mode='hybrid'):
         search_results = index.query(
             vector=dense_vector,
             sparse_vector=sparse_vector,
-            top_k=10,
+            top_k=40,
             include_metadata=True
         )
-        chunks = [match['metadata']['text'] for match in search_results['matches']]
-        titles = [match['metadata']['title'] for match in search_results['matches']]
+        # DEFENSE: drop untrusted / tampered chunks BEFORE the re-ranker
+        safe_matches = filter_matches(defense, search_results['matches'])
+        if not safe_matches:
+            st.warning("No trusted context found in the database.")
+            st.stop()
+
+        retrieved_chunks = [m['metadata']['text'] for m in safe_matches]
+        retrieved_titles = [m['metadata']['title'] for m in safe_matches]
+
         scores = reranker.predict([[query, chunk] for chunk in chunks])
         scored = sorted(zip(scores, chunks, titles), key=lambda x: x[0], reverse=True)
         top_chunks = [chunk for _, chunk, _ in scored[:3]]
@@ -228,12 +242,12 @@ if st.button("Search") and query:
         sparse_vector = sparse_model.encode_queries(query)
 
         # 2. Hybrid Retrieval
-        # We retrieve the Top 10 broad matches first
+        # We retrieve the Top 40 broad matches first
         try:
             search_results = index.query(
                 vector=dense_vector,
                 sparse_vector=sparse_vector,
-                top_k=10,
+                top_k=40,
                 include_metadata=True
             )
         except Exception as e:
@@ -245,8 +259,14 @@ if st.button("Search") and query:
             st.stop()
 
         # Extract text chunks
-        retrieved_chunks = [match['metadata']['text'] for match in search_results['matches']]
-        retrieved_titles = [match['metadata']['title'] for match in search_results['matches']]
+        # DEFENSE: drop untrusted / tampered chunks BEFORE the re-ranker
+        safe_matches = filter_matches(defense, search_results['matches'])
+        if not safe_matches:
+            st.warning("No trusted context found in the database.")
+            st.stop()
+
+        retrieved_chunks = [m['metadata']['text'] for m in safe_matches]
+        retrieved_titles = [m['metadata']['title'] for m in safe_matches]
 
         # 3. Re-Ranking (Cross-Encoder)
         # We ask our re-ranker to score how well each chunk answers the specific query
@@ -273,7 +293,7 @@ if st.button("Search") and query:
         st.subheader("Top Retrieved Contexts (After Re-Ranking)")
         for score, chunk, title in top_3_results:
             with st.expander(f"{title} (Re-Rank Score: {score:.2f})", expanded=True):
-                st.write(chunk)
+                st.write(defense.render(chunk))
 
         st.divider()
         st.subheader("Claim Verification")
