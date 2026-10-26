@@ -1,0 +1,19 @@
+# Environment variables
+.env
+
+# Python compilation files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+miniconda3/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# textbooks/chunk/*.jsonl

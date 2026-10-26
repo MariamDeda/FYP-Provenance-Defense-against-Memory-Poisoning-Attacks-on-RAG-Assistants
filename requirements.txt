@@ -1,0 +1,15 @@
+# Data processing and embeddings
+sentence-transformers
+pinecone
+pinecone-text[splade]
+nltk
+
+# Backend / API Integration
+huggingface-hub
+requests
+transformers
+torch
+torchvision
+
+# Web UI
+streamlit 
