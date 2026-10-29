@@ -1,0 +1,35 @@
+# Environment variables
+.env
+
+# Python compilation files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+miniconda3/
+
+# Logs and databases
+*.log
+*.sqlite3
+
+# textbooks/chunk/*.jsonl
+
+# Secrets and live experiment artifacts
+.streamlit/secrets.toml
+runtime_data/
+defense_state.json
+defense_state.json.tmp
+backup_*.json
+restored_*.json
+attack2_state.json
+attack6_state.json
+attack10_state.json
+attack11_state.json
+attack15_state.json
+attack15_backup.json
+__pycache__/
+*.py[cod]

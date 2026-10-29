@@ -1,0 +1,18 @@
+# Retrieval / model stack
+sentence-transformers
+pinecone
+pinecone-text[splade]
+nltk
+numpy
+pandas
+plotly
+
+# API integration
+huggingface-hub
+requests
+transformers
+torch
+torchvision
+
+# Web UI (fragments support the optional live 30-second audit refresh)
+streamlit>=1.40

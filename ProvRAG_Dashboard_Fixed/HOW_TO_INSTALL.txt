@@ -1,0 +1,8 @@
+1) Revoke/rotate the API keys embedded in the uploaded source archive. This fixed build does not include those values.
+2) Copy .streamlit/secrets.toml.example to .streamlit/secrets.toml and enter fresh credentials.
+3) Create/activate a Python virtual environment, then run: pip install -r requirements.txt
+4) Start the assistant:  streamlit run app.py --server.port 8501
+5) Start the complete dashboard in a second terminal: streamlit run dashboard.py --server.port 8502
+6) If trust filtering blocks clean vectors, ensure add_provenance.py has stamped trust metadata onto the clean corpus IDs.
+7) Use 8502 -> Attack lab to capture a clean baseline, inject an attack, then run the same query with no defense, trust-only, and finally full defense.
+8) Use 8502 -> Security monitor -> Refresh live audit now to inspect real live vector/hash counts and detected attack names.

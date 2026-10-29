@@ -1,18 +1,11 @@
 @echo off
-echo Starting MedicalRAG application...
-
-:: Check if the virtual environment exists
+echo Starting the MedicalRAG + ProvRAG dashboard...
+cd /d "%~dp0"
 if not exist "venv\" (
-    echo Error: Virtual environment not found. Please run setup.bat first.
+    echo Virtual environment not found. Run setup.bat first.
     pause
     exit /b 1
 )
-
-:: Activate the virtual environment
 call venv\Scripts\activate
-
-:: Run the Streamlit app
-echo Launching Streamlit...
 streamlit run app.py
-
 pause

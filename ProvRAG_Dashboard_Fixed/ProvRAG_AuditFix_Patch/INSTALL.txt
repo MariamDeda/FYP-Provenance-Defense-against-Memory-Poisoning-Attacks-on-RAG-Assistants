@@ -1,0 +1,10 @@
+ProvRAG dashboard audit fix
+
+Copy dashboard.py and defense_hook.py from this folder into your project's inner folder, replacing the existing files:
+C:\Users\Lenovo\Documents\FYP\ProvRAG_Dashboard_Fixed\ProvRAG_Dashboard_Fixed
+
+Stop the old dashboard with Ctrl+C before replacing files.
+Then restart from that project folder:
+py -m streamlit run dashboard.py --server.port 8502
+
+The files passed Python syntax compilation in the build environment. Live Pinecone behavior still depends on the user's configured credentials, index, and provenance manifest.

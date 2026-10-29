@@ -13,3 +13,7 @@ torchvision
 
 # Web UI
 streamlit 
+# Dashboard UI
+plotly
+pandas
+scikit-learn

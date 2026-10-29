@@ -6,7 +6,10 @@
    cd ~/path-to-project-folder
    
    # activate virtual environment:
+   # Linux: 
    source venv/bin/activate
+   # Windows: 
+   .venv\Scripts\activate
 
    # set API keys:
    export PINECONE_API_KEY="your_new_key"

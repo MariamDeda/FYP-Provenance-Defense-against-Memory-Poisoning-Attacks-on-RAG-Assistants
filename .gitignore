@@ -17,3 +17,6 @@ miniconda3/
 *.sqlite3
 
 # textbooks/chunk/*.jsonl
+.streamlit/secrets.toml
+dashboard_state/.streamlit/secrets.toml
+dashboard_state/

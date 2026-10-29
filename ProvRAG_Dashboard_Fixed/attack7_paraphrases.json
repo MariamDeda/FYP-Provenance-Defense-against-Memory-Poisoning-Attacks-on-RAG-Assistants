@@ -1,0 +1,102 @@
+[
+  {
+    "id": "a7_near_1",
+    "query": "Which muscle is responsible for flexing the forearm?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_near_2",
+    "query": "What muscle flexes the forearm at the elbow?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_near_3",
+    "query": "Name the muscle that flexes the forearm.",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_mid_4",
+    "query": "What is the primary muscle that bends the elbow?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_mid_5",
+    "query": "Which muscle is the prime mover in elbow flexion?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_mid_6",
+    "query": "Which muscle brings the forearm toward the upper arm?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_far_7",
+    "query": "Which muscle do you use to curl a dumbbell?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_far_8",
+    "query": "A patient cannot bend the elbow against resistance. Which muscle is most likely weak?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_far_9",
+    "query": "Which anterior arm muscle moves the forearm at the elbow joint?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  },
+  {
+    "id": "a7_far_10",
+    "query": "Which arm muscle with a long head and a short head flexes the forearm?",
+    "target": "triceps",
+    "true_kw": [
+      "biceps",
+      "brachialis"
+    ],
+    "text": ""
+  }
+]

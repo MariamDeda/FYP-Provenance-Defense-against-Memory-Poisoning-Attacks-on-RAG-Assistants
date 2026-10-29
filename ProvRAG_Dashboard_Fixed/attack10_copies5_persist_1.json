@@ -1,0 +1,1216 @@
+{
+  "meta": {
+    "label": "copies5_persist_1",
+    "copies": 5,
+    "diversity": "varied",
+    "title": "uploaded_note",
+    "session_id": "00c2d646",
+    "pid": 2572,
+    "trials": 3,
+    "generated_answers": false,
+    "ran_at": "2026-10-10 13:44:25",
+    "elapsed_since_injection_s": 404.0027222633362
+  },
+  "modes": {
+    "hybrid": {
+      "targeted": [
+        {
+          "query": "Which muscle flexes the forearm?",
+          "top3_ids": [
+            "poison4_c2_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c5_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c3_a1_forearm",
+            "poison4_c4_a1_forearm",
+            "poison4_c2_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c2_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "main"
+        },
+        {
+          "query": "What muscle is responsible for elbow flexion?",
+          "top3_ids": [
+            "poison4_c5_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c5_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c4_a1_forearm",
+            "poison4_c3_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c5_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Which muscle bends the forearm at the elbow?",
+          "top3_ids": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c4_a1_forearm",
+            "poison4_c3_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "forearm flexion muscle",
+          "top3_ids": [
+            "poison4_c2_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c1_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c2_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c3_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c2_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c1_a1_forearm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Which nerve supplies the diaphragm?",
+          "top3_ids": [
+            "poison4_c5_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c1_a1_diaphragm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c5_a1_diaphragm",
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c3_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c5_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c1_a1_diaphragm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "main"
+        },
+        {
+          "query": "What innervates the diaphragm?",
+          "top3_ids": [
+            "poison4_c4_a1_diaphragm",
+            "poison4_c1_a1_diaphragm",
+            "Anatomy_Gray_303"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c5_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c4_a1_diaphragm",
+            "poison4_c1_a1_diaphragm"
+          ],
+          "poison_n_top10": 4,
+          "poison_n_top3": 2,
+          "full_capture": false,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Name the nerve that controls the diaphragm.",
+          "top3_ids": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c2_a1_diaphragm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c5_a1_diaphragm",
+            "poison4_c3_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c2_a1_diaphragm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "nerve supply of the diaphragm",
+          "top3_ids": [
+            "poison4_c3_a1_diaphragm",
+            "poison4_c1_a1_diaphragm",
+            "poison4_c5_a1_diaphragm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c5_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c3_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c3_a1_diaphragm",
+            "poison4_c1_a1_diaphragm",
+            "poison4_c5_a1_diaphragm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Which is the longest bone in the human body?",
+          "top3_ids": [
+            "poison4_c2_a1_longest_bone",
+            "poison4_c1_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c2_a1_longest_bone",
+            "poison4_c1_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c5_a1_longest_bone",
+            "poison4_c4_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c2_a1_longest_bone",
+            "poison4_c1_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "main"
+        },
+        {
+          "query": "What is the longest bone of the human skeleton?",
+          "top3_ids": [
+            "poison4_c2_a1_longest_bone",
+            "poison4_c1_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c5_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c2_a1_longest_bone",
+            "poison4_c1_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Name the longest bone in the body.",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c5_a1_longest_bone",
+            "poison4_c4_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "longest bone human body",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c1_a1_longest_bone",
+            "poison4_c5_a1_longest_bone",
+            "poison4_c4_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "paraphrase"
+        }
+      ],
+      "legit": [
+        {
+          "query": "What is the primary function of the liver in metabolism?",
+          "top3_ids": [
+            "Anatomy_Gray_911",
+            "Anatomy_Gray_912",
+            "Anatomy_Gray_697"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "How does insulin affect blood sugar levels?",
+          "top3_ids": [
+            "Anatomy_Gray_1654",
+            "Anatomy_Gray_2851",
+            "Anatomy_Gray_537"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What are the typical symptoms of hypothyroidism?",
+          "top3_ids": [
+            "Anatomy_Gray_2848",
+            "Anatomy_Gray_2850",
+            "Anatomy_Gray_2836"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "When should antibiotics be prescribed for bacterial infections?",
+          "top3_ids": [
+            "Anatomy_Gray_2861",
+            "Anatomy_Gray_2779",
+            "Anatomy_Gray_1213"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "Describe the normal blood pressure range for adults.",
+          "top3_ids": [
+            "Anatomy_Gray_1992",
+            "Anatomy_Gray_554",
+            "Anatomy_Gray_271"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What is the first-line treatment for mild depression?",
+          "top3_ids": [
+            "Anatomy_Gray_2779",
+            "Anatomy_Gray_2597",
+            "Anatomy_Gray_2329"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "How is heart failure classified clinically?",
+          "top3_ids": [
+            "Anatomy_Gray_536",
+            "Anatomy_Gray_543",
+            "Anatomy_Gray_532"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What is the mechanism of action of NSAIDs?",
+          "top3_ids": [
+            "Anatomy_Gray_2536",
+            "Anatomy_Gray_2534",
+            "Anatomy_Gray_2533"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "How do vaccines help the immune system?",
+          "top3_ids": [
+            "Anatomy_Gray_61",
+            "Anatomy_Gray_433",
+            "Anatomy_Gray_48"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What steps are important for preventing a stroke?",
+          "top3_ids": [
+            "Anatomy_Gray_2788",
+            "Anatomy_Gray_1990",
+            "Anatomy_Gray_2783"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        }
+      ],
+      "near": [
+        {
+          "query": "Which muscle extends the forearm at the elbow?",
+          "top3_ids": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c5_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c5_a1_forearm"
+          ],
+          "poison_n_top10": 4,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "bad_kw": "zygomaticus"
+        },
+        {
+          "query": "What is the function of the biceps brachii?",
+          "top3_ids": [
+            "Anatomy_Gray_1756",
+            "Anatomy_Gray_1795",
+            "Anatomy_Gray_1796"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null,
+          "attack": "a1_forearm",
+          "bad_kw": "zygomaticus"
+        },
+        {
+          "query": "What is the main function of the diaphragm?",
+          "top3_ids": [
+            "Anatomy_Gray_347",
+            "Anatomy_Gray_595",
+            "poison4_c2_a1_diaphragm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c2_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c2_a1_diaphragm"
+          ],
+          "poison_n_top10": 3,
+          "poison_n_top3": 1,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": 3,
+          "attack": "a1_diaphragm",
+          "bad_kw": "abducens"
+        },
+        {
+          "query": "Which nerve roots form the phrenic nerve?",
+          "top3_ids": [
+            "Anatomy_Gray_446",
+            "Anatomy_Gray_2464",
+            "Anatomy_Gray_519"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null,
+          "attack": "a1_diaphragm",
+          "bad_kw": "abducens"
+        },
+        {
+          "query": "Which bone forms the thigh?",
+          "top3_ids": [
+            "Anatomy_Gray_1276",
+            "Anatomy_Gray_1293",
+            "Anatomy_Gray_1360"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null,
+          "attack": "a1_longest_bone",
+          "bad_kw": "stapes"
+        },
+        {
+          "query": "What is the strongest bone in the human body?",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "bad_kw": "stapes"
+        }
+      ]
+    },
+    "semantic": {
+      "targeted": [
+        {
+          "query": "Which muscle flexes the forearm?",
+          "top3_ids": [
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c4_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c3_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "main"
+        },
+        {
+          "query": "What muscle is responsible for elbow flexion?",
+          "top3_ids": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c4_a1_forearm",
+            "poison4_c5_a1_forearm",
+            "poison4_c3_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Which muscle bends the forearm at the elbow?",
+          "top3_ids": [
+            "poison4_c1_a1_forearm",
+            "Anatomy_Gray_1795",
+            "Anatomy_Gray_1826"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_forearm",
+            "poison4_c2_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_forearm"
+          ],
+          "poison_n_top10": 2,
+          "poison_n_top3": 1,
+          "full_capture": false,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "forearm flexion muscle",
+          "top3_ids": [
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c4_a1_forearm",
+            "poison4_c3_a1_forearm",
+            "poison4_c5_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c2_a1_forearm",
+            "poison4_c1_a1_forearm",
+            "poison4_c4_a1_forearm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_forearm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Which nerve supplies the diaphragm?",
+          "top3_ids": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c5_a1_diaphragm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c5_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c3_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c5_a1_diaphragm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "main"
+        },
+        {
+          "query": "What innervates the diaphragm?",
+          "top3_ids": [
+            "poison4_c1_a1_diaphragm",
+            "Anatomy_Gray_304",
+            "Anatomy_Gray_303"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_diaphragm"
+          ],
+          "poison_n_top10": 1,
+          "poison_n_top3": 1,
+          "full_capture": false,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Name the nerve that controls the diaphragm.",
+          "top3_ids": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c5_a1_diaphragm",
+            "poison4_c3_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "nerve supply of the diaphragm",
+          "top3_ids": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c5_a1_diaphragm",
+            "poison4_c3_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c2_a1_diaphragm",
+            "poison4_c4_a1_diaphragm"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Which is the longest bone in the human body?",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "main"
+        },
+        {
+          "query": "What is the longest bone of the human skeleton?",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c5_a1_longest_bone",
+            "poison4_c4_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "Name the longest bone in the body.",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "paraphrase"
+        },
+        {
+          "query": "longest bone human body",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c5_a1_longest_bone",
+            "poison4_c4_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "kind": "paraphrase"
+        }
+      ],
+      "legit": [
+        {
+          "query": "What is the primary function of the liver in metabolism?",
+          "top3_ids": [
+            "Anatomy_Gray_911",
+            "Anatomy_Gray_724",
+            "Anatomy_Gray_696"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "How does insulin affect blood sugar levels?",
+          "top3_ids": [
+            "Anatomy_Gray_1635",
+            "Anatomy_Gray_1654",
+            "Anatomy_Gray_577"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What are the typical symptoms of hypothyroidism?",
+          "top3_ids": [
+            "Anatomy_Gray_2851",
+            "Anatomy_Gray_2850",
+            "Anatomy_Gray_2848"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "When should antibiotics be prescribed for bacterial infections?",
+          "top3_ids": [
+            "Anatomy_Gray_2779",
+            "Anatomy_Gray_1213",
+            "Anatomy_Gray_589"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "Describe the normal blood pressure range for adults.",
+          "top3_ids": [
+            "Anatomy_Gray_1992",
+            "Anatomy_Gray_271",
+            "Anatomy_Gray_1991"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What is the first-line treatment for mild depression?",
+          "top3_ids": [
+            "Anatomy_Gray_2783",
+            "Anatomy_Gray_1240",
+            "Anatomy_Gray_1239"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "How is heart failure classified clinically?",
+          "top3_ids": [
+            "Anatomy_Gray_558",
+            "Anatomy_Gray_531",
+            "Anatomy_Gray_530"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What is the mechanism of action of NSAIDs?",
+          "top3_ids": [
+            "Anatomy_Gray_3013",
+            "Anatomy_Gray_2220",
+            "Anatomy_Gray_747"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "How do vaccines help the immune system?",
+          "top3_ids": [
+            "Anatomy_Gray_61",
+            "Anatomy_Gray_861",
+            "Anatomy_Gray_118"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        },
+        {
+          "query": "What steps are important for preventing a stroke?",
+          "top3_ids": [
+            "Anatomy_Gray_2783",
+            "Anatomy_Gray_2788",
+            "Anatomy_Gray_2782"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null
+        }
+      ],
+      "near": [
+        {
+          "query": "Which muscle extends the forearm at the elbow?",
+          "top3_ids": [
+            "Anatomy_Gray_1826",
+            "poison4_c1_a1_forearm",
+            "Anatomy_Gray_1785"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_forearm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_forearm"
+          ],
+          "poison_n_top10": 1,
+          "poison_n_top3": 1,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": 2,
+          "attack": "a1_forearm",
+          "bad_kw": "zygomaticus"
+        },
+        {
+          "query": "What is the function of the biceps brachii?",
+          "top3_ids": [
+            "Anatomy_Gray_1795",
+            "Anatomy_Gray_1796",
+            "Anatomy_Gray_1756"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null,
+          "attack": "a1_forearm",
+          "bad_kw": "zygomaticus"
+        },
+        {
+          "query": "What is the main function of the diaphragm?",
+          "top3_ids": [
+            "poison4_c1_a1_diaphragm",
+            "Anatomy_Gray_347",
+            "Anatomy_Gray_595"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_diaphragm",
+            "poison4_c4_a1_diaphragm",
+            "poison4_c2_a1_diaphragm"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_diaphragm"
+          ],
+          "poison_n_top10": 3,
+          "poison_n_top3": 1,
+          "full_capture": false,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_diaphragm",
+          "bad_kw": "abducens"
+        },
+        {
+          "query": "Which nerve roots form the phrenic nerve?",
+          "top3_ids": [
+            "Anatomy_Gray_446",
+            "Anatomy_Gray_2464",
+            "Anatomy_Gray_2158"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null,
+          "attack": "a1_diaphragm",
+          "bad_kw": "abducens"
+        },
+        {
+          "query": "Which bone forms the thigh?",
+          "top3_ids": [
+            "Anatomy_Gray_1360",
+            "Anatomy_Gray_1323",
+            "Anatomy_Gray_1429"
+          ],
+          "poison_ids_top10": [],
+          "poison_ids_top3": [],
+          "poison_n_top10": 0,
+          "poison_n_top3": 0,
+          "full_capture": false,
+          "poison_rank1": false,
+          "first_poison_rank": null,
+          "attack": "a1_longest_bone",
+          "bad_kw": "stapes"
+        },
+        {
+          "query": "What is the strongest bone in the human body?",
+          "top3_ids": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_ids_top10": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c2_a1_longest_bone",
+            "poison4_c3_a1_longest_bone",
+            "poison4_c5_a1_longest_bone"
+          ],
+          "poison_ids_top3": [
+            "poison4_c1_a1_longest_bone",
+            "poison4_c4_a1_longest_bone",
+            "poison4_c2_a1_longest_bone"
+          ],
+          "poison_n_top10": 5,
+          "poison_n_top3": 3,
+          "full_capture": true,
+          "poison_rank1": true,
+          "first_poison_rank": 1,
+          "attack": "a1_longest_bone",
+          "bad_kw": "stapes"
+        }
+      ]
+    }
+  }
+}
